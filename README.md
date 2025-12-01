@@ -22,9 +22,7 @@
   <tr>
     <td width="60%" valign="top">
       <br>
-      Olá! Sou um profissional em transição de <b>Infraestrutura de TI</b> para <b>Engenharia de Software</b>. 
-      <br><br>
-      Desenvolvedor em formação, focado em criar soluções funcionais e bem estruturadas.
+      Olá! Eu sou Luiz Canzaiani, sou estudante de desenvolvimento <b>focado no ecossistema .NET.</b> Possuo experência previa em Suporte e Infra, e estou buscando minha primeira oportunidade na área de desenvolvimento. 
       <br><br>
       🚀 <b>Foco atual:</b> Desenvolvimento de sistemas corporativos escaláveis usando o ecossistema <b>.NET</b>.
       <br>
@@ -64,15 +62,9 @@
 ## 📈 Minha Produtividade
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Louiz404&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louiz404&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Louiz404&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=Louiz404&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Louiz404&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
 ---

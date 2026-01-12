@@ -22,11 +22,11 @@
   <tr>
     <td width="60%" valign="top">
       <br>
-      Olá! Eu sou Luiz Canzaiani, sou estudante de desenvolvimento <b>focado no ecossistema .NET.</b> Possuo experência previa em Suporte e Infra, e estou buscando minha primeira oportunidade na área de desenvolvimento. 
+      Olá! Eu sou Luiz Canzaiani, sou formado em Gestão de Tecnologia da Informação <b>focado no ecossistema .NET.</b> Possuo experência previa em Suporte e Infra, e estou sempre em busca de novos desafios e conhecimentos. 
       <br><br>
       🚀 <b>Foco atual:</b> Desenvolvimento de sistemas corporativos escaláveis usando o ecossistema <b>.NET</b>.
       <br>
-      🎯 <b>Objetivo:</b> Atuar como Desenvolvedor Júnior, resolvendo problemas reais com autonomia e código de qualidade.
+      🎯 <b>Objetivo:</b> Resolver problemas com autonomia e código de qualidade.
       <br>
       🧠 <b>Diferencial:</b> Raciocínio lógico aguçado para regras de negócio (ex: validações complexas de estoque e segurança).
     </td>
@@ -55,7 +55,7 @@
 | 📦 Projeto | 🚀 Stack Principal | 📝 O que eu resolvi? |
 | :--- | :---: | :--- |
 | **[🍎 Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas)** | `C#` `.NET 8` `MVC` `SQL` | **Sistema de Gestão de Estoque Avançado.**<br>Implementei lógica de **Kardex** para rastreabilidade total. Criei dashboards com gráficos em tempo real e sistema de alerta de validade para evitar prejuízos. |
-| **[🎟️ Sistema de Ingressos](https://github.com/Louiz404/VendaIngressos)** | `ASP.NET` `EF Core` `Identity` | **Plataforma de Vendas de Eventos.**<br>Foco em segurança com *Identity* e relacionamentos complexos de banco de dados (1:N, N:N) para gerenciar assentos e categorias. |
+| **[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)** | `ASP.NET` `SQL` `.NET 10` | **Plataforma completa de venda de ingressos e gestão de eventos desenvolvida em ASP.NET Core. Inclui dashboard para organizadores, seleção visual de assentos, geração de ingressos em PDF/QR Code e controle de acesso via Identity.. |
 
 ---
 

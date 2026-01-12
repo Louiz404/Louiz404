@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <h3>💻 Backend Developer .NET </h3>
+  <h3>💻 Full-Stack Developer </h3>
   <p><em>"Transformando requisitos complexos em código limpo e funcional."</em></p>
 
  <a href="https://www.linkedin.com/in/Luiz-Canziani" target="_blank">
@@ -40,13 +40,12 @@
 
 ## 🛠️ Tech Stack
 
-<div align="center">  
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,vscode,visualstudio&perline=4" />
-    <br><br>
-    <img src="https://skillicons.dev/icons?i=sqlserver,mysql,git,github,docker,linux,python,html,css" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,python,html,css,supabase,mysql,git,github,docker,linux,vscode,visualstudio&perline=8" />
   </a>
 </div>
+
 
 ---
 
@@ -55,7 +54,7 @@
 | 📦 Projeto | 🚀 Stack Principal | 📝 O que eu resolvi? |
 | :--- | :---: | :--- |
 | **[🍎 Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas)** | `C#` `.NET 8` `MVC` `SQL` | **Sistema de Gestão de Estoque Avançado.**<br>Implementei lógica de **Kardex** para rastreabilidade total. Criei dashboards com gráficos em tempo real e sistema de alerta de validade para evitar prejuízos. |
-| **[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)** | `ASP.NET` `SQL` `.NET 10` | **Plataforma completa de venda de ingressos e gestão de eventos desenvolvida em ASP.NET Core. Inclui dashboard para organizadores, seleção visual de assentos, geração de ingressos em PDF/QR Code e controle de acesso via Identity.. |
+| **[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)** | `ASP.NET` `SQL` `.NET 10` | **Plataforma completa de venda de ingressos e gestão de eventos.**<br> desenvolvida em ASP.NET Core. Inclui dashboard para organizadores, seleção visual de assentos, geração de ingressos em PDF/QR Code e controle de acesso via Identity. |
 
 ---
 

@@ -1,73 +1,120 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=80&section=header&text=Luiz%20Canziani&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%"/>
-</div>
-
-<div align="center">
-  <h3>💻 Full-Stack Developer </h3>
-  <p><em>"Transformando requisitos complexos em código limpo e funcional."</em></p>
-
- <a href="https://www.linkedin.com/in/Luiz-Canziani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="mailto:luiz.canzianijr@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=100&section=header&text=Luiz%20Canziani&fontSize=52&fontColor=e8e8e8&fontAlignY=45&animation=fadeIn&desc=Full-Stack%20Developer&descSize=15&descAlignY=68&descColor=888888" width="100%"/>
 </div>
 
 <br>
 
-## ⚡ Sobre Mim
+<div align="center">
+  <a href="https://www.linkedin.com/in/Luiz-Canziani" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230a0a0a?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
+  </a>
+  &nbsp;
+  <a href="mailto:luiz.canzianijr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-%230a0a0a?style=flat-square&logo=gmail&logoColor=white&labelColor=0a0a0a"/>
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Louiz404&style=flat-square&color=0a0a0a&label=profile+views"/>
+</div>
+
+<br>
+
+---
 
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="62%" valign="middle">
       <br>
-      Olá! Eu sou Luiz Canzaiani, sou formado em Gestão de Tecnologia da Informação <b>focado no ecossistema .NET.</b> Possuo experência previa em Suporte e Infra, e estou sempre em busca de novos desafios e conhecimentos. 
-      <br><br>
-      🚀 <b>Foco atual:</b> Desenvolvimento de sistemas corporativos escaláveis usando o ecossistema <b>.NET</b>.
+      <p>
+        Sou <strong>Luiz Canziani</strong>, desenvolvedor Full-Stack com formação em Gestão de TI e histórico em infraestrutura e suporte.
+        Construo sistemas que resolvem problemas reais — com arquitetura limpa, código sustentável e foco em resultado.
+      </p>
       <br>
-      🎯 <b>Objetivo:</b> Resolver problemas com autonomia e código de qualidade.
+      <p>
+        &rarr;&nbsp; Desenvolvendo uma <strong>plataforma de assinatura digital</strong> enterprise com foco em segurança e usabilidade<br>
+        &rarr;&nbsp; Criei uma rede social para o mercado imobiliário com <strong>ganho de 50%</strong> em eficiência operacional<br>
+        &rarr;&nbsp; Stack principal: <code>TypeScript</code> &middot; <code>Next.js</code> &middot; <code>React</code> &middot; <code>MongoDB</code> &middot; <code>.NET</code>
+      </p>
       <br>
-      🧠 <b>Diferencial:</b> Raciocínio lógico aguçado para regras de negócio (ex: validações complexas de estoque e segurança).
     </td>
-    <td width="40%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="90%">
+    <td width="38%" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="88%"/>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+## Projetos
+
+<br>
+
+**🔐 Plataforma de Assinatura Digital** &nbsp;`em desenvolvimento`
+
+> Stack: `Next.js` `TypeScript` `React` `MongoDB`
+
+Sistema enterprise voltado à assinatura eletrônica de documentos com autenticidade jurídica. Arquitetura pensada para compliance, rastreabilidade e experiência de usuário sem atrito — do upload ao certificado assinado.
+
+<br>
+
+**🏠 Rede Social Imobiliária**
+
+> Stack: `Next.js` `TypeScript` `React` `MongoDB`
+
+Plataforma social completa para corretores, seguradoras e correspondentes bancários. Ferramentas integradas de simulação, gestão de leads e documentação reduziram o tempo de processos críticos em **até 50%**. Sistema com múltiplos perfis de acesso e fluxos distintos por segmento.
+
+<br>
+
+**[🍎 Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas)**
+
+> Stack: `C#` `.NET 8` `MVC` `SQL`
+
+Sistema avançado de gestão de estoque com lógica de Kardex para rastreabilidade completa de movimentações. Dashboards em tempo real, alertas de validade e relatórios automatizados para controle de perdas.
+
+<br>
+
+**[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)**
+
+> Stack: `ASP.NET Core` `.NET 10` `SQL`
+
+Plataforma de venda e gestão de ingressos para eventos. Seleção visual de assentos, geração de PDF com QR Code, dashboard para organizadores e controle de acesso via Identity.
+
+---
+
+## Stack
 
 <div align="center">
+  <br>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,python,html,css,supabase,mysql,git,github,docker,linux,vscode,visualstudio&perline=8" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,cs,dotnet,mongodb,mysql,supabase,python,html,css,git,docker,linux,vscode&perline=8&theme=dark"/>
   </a>
-</div>
-
-
----
-
-## 🏆 Projetos em Destaque
-
-| 📦 Projeto | 🚀 Stack Principal | 📝 O que eu resolvi? |
-| :--- | :---: | :--- |
-| **[🍎 Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas)** | `C#` `.NET 8` `MVC` `SQL` | **Sistema de Gestão de Estoque Avançado.**<br>Implementei lógica de **Kardex** para rastreabilidade total. Criei dashboards com gráficos em tempo real e sistema de alerta de validade para evitar prejuízos. |
-| **[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)** | `ASP.NET` `SQL` `.NET 10` | **Plataforma completa de venda de ingressos e gestão de eventos.**<br> desenvolvida em ASP.NET Core. Inclui dashboard para organizadores, seleção visual de assentos, geração de ingressos em PDF/QR Code e controle de acesso via Identity. |
-
----
-
-## 📈 Minha Produtividade
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Louiz404&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Louiz404&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
 ---
 
+## Atividade
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer"/>
+  <img src="https://streak-stats.demolab.com?user=Louiz404&theme=github-dark&hide_border=true&border_radius=4&date_format=j%20M%5B%20Y%5D&background=0d1117&stroke=30363d&ring=e8e8e8&fire=e8e8e8&currStreakNum=e8e8e8&sideNums=888888&currStreakLabel=888888&sideLabels=888888&dates=555555" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Louiz404&show_icons=true&theme=github_dark&hide_border=true&border_radius=4&include_all_commits=true&icon_color=888888&title_color=e8e8e8&text_color=888888&bg_color=0d1117" width="48%"/>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Louiz404&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=888888&line=e8e8e8&point=e8e8e8&area_color=30363d" width="96%"/>
+</div>
+
+---
+
+<br>
+
+<div align="center">
+  <sub>Formado em Gestão de TI &nbsp;&middot;&nbsp; Experiência em Suporte & Infraestrutura &nbsp;&middot;&nbsp; Sempre construindo</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=80&section=footer"/>
 </div>

@@ -1,120 +1,143 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=100&section=header&text=Luiz%20Canziani&fontSize=52&fontColor=e8e8e8&fontAlignY=45&animation=fadeIn&desc=Full-Stack%20Developer&descSize=15&descAlignY=68&descColor=888888" width="100%"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:0B3D91,100:0A0E14&height=150&section=header&text=Luiz%20Canziani&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20·%20Full%20Stack%20·%20System%20Design&descAlignY=58&descSize=15&descColor=6EA8FF&animation=fadeIn" />
+
+<a href="https://www.linkedin.com/in/luiz-canziani/"><img src="https://img.shields.io/badge/LinkedIn-0A0E14?style=flat-square&logo=linkedin&logoColor=4C8DFF" /></a>
+<a href="mailto:luizacjunior@outlook.com"><img src="https://img.shields.io/badge/Email-0A0E14?style=flat-square&logo=microsoftoutlook&logoColor=4C8DFF" /></a>
+<a href="https://github.com/Louiz404"><img src="https://img.shields.io/badge/GitHub-0A0E14?style=flat-square&logo=github&logoColor=FFFFFF" /></a>
+
 </div>
 
 <br>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/Luiz-Canziani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230a0a0a?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
-  </a>
-  &nbsp;
-  <a href="mailto:luiz.canzianijr@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%230a0a0a?style=flat-square&logo=gmail&logoColor=white&labelColor=0a0a0a"/>
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Louiz404&style=flat-square&color=0a0a0a&label=profile+views"/>
-</div>
+## Sobre mim
+
+Software Engineer full stack, focado em construir produtos de ponta a ponta — da modelagem do domínio à operação em produção. Atuo hoje no ecossistema **OutBroker** (PropTech) e conduzo o desenvolvimento técnico da **OutSign**, uma plataforma SaaS de assinatura eletrônica.
+
+Gosto de trabalhar sobre o problema inteiro: entender a necessidade real, desenhar a arquitetura, tomar as decisões técnicas certas e levar até produção.
 
 <br>
 
----
+## Skills
 
 <table>
-  <tr>
-    <td width="62%" valign="middle">
-      <br>
-      <p>
-        Sou <strong>Luiz Canziani</strong>, desenvolvedor Full-Stack com formação em Gestão de TI e histórico em infraestrutura e suporte.
-        Construo sistemas que resolvem problemas reais — com arquitetura limpa, código sustentável e foco em resultado.
-      </p>
-      <br>
-      <p>
-        &rarr;&nbsp; Desenvolvendo uma <strong>plataforma de assinatura digital</strong> enterprise com foco em segurança e usabilidade<br>
-        &rarr;&nbsp; Criei uma rede social para o mercado imobiliário com <strong>ganho de 50%</strong> em eficiência operacional<br>
-        &rarr;&nbsp; Stack principal: <code>TypeScript</code> &middot; <code>Next.js</code> &middot; <code>React</code> &middot; <code>MongoDB</code> &middot; <code>.NET</code>
-      </p>
-      <br>
-    </td>
-    <td width="38%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="88%"/>
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+
+**Linguagens & Runtime**
+TypeScript · JavaScript
+Node.js · C#
+
+</td>
+<td width="33%" valign="top">
+
+**Frontend & Backend**
+React · Next.js
+REST APIs · .NET
+
+</td>
+<td width="33%" valign="top">
+
+**Dados**
+MongoDB · SQL
+Modelagem de dados
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Engenharia**
+Software Architecture
+System Design
+
+</td>
+<td width="33%" valign="top">
+
+**Infraestrutura**
+Docker · Linux
+Git / GitHub
+
+</td>
+<td width="33%" valign="top">
+
+**Domínio**
+SaaS · PropTech
+Digital Signatures
+
+</td>
+</tr>
 </table>
 
----
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,dotnet,cs,mongodb,docker,linux,git&theme=dark" />
+</div>
+
+<br>
+
+## Construindo agora
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏠 OutBroker** — PropTech
+Plataforma imobiliária com múltiplos produtos: publicação de imóveis, matching de oportunidades, simuladores financeiros e análise de contratos.
+`Frontend` `APIs` `Modelagem de dados` `Arquitetura`
+
+</td>
+<td width="50%" valign="top">
+
+**🔐 OutSign** — SaaS
+Assinatura eletrônica end-to-end: arquitetura, autenticação, gestão de documentos e fluxos de assinatura.
+`Full stack` `Auth` `APIs` `Produção`
+
+</td>
+</tr>
+</table>
+
+<br>
 
 ## Projetos
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**🔐 Plataforma de Assinatura Digital** &nbsp;`em desenvolvimento`
+**Quitanda Bits & Bananas**
+`C#` `ASP.NET MVC` `.NET 8` `SQL`
+Gestão de estoque com Kardex, rastreabilidade e dashboards gerenciais.
+[→ repositório](https://github.com/Louiz404/QuitandaBitseBananas)
 
-> Stack: `Next.js` `TypeScript` `React` `MongoDB`
+</td>
+<td width="50%" valign="top">
 
-Sistema enterprise voltado à assinatura eletrônica de documentos com autenticidade jurídica. Arquitetura pensada para compliance, rastreabilidade e experiência de usuário sem atrito — do upload ao certificado assinado.
+**Ticket Sales**
+`ASP.NET Core` `.NET 10` `SQL` `Identity`
+Venda de ingressos com seleção de assentos, QR Code e emissão em PDF.
+[→ repositório](https://github.com/Louiz404/Ticket-Sales)
 
-<br>
-
-**🏠 Rede Social Imobiliária**
-
-> Stack: `Next.js` `TypeScript` `React` `MongoDB`
-
-Plataforma social completa para corretores, seguradoras e correspondentes bancários. Ferramentas integradas de simulação, gestão de leads e documentação reduziram o tempo de processos críticos em **até 50%**. Sistema com múltiplos perfis de acesso e fluxos distintos por segmento.
-
-<br>
-
-**[🍎 Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas)**
-
-> Stack: `C#` `.NET 8` `MVC` `SQL`
-
-Sistema avançado de gestão de estoque com lógica de Kardex para rastreabilidade completa de movimentações. Dashboards em tempo real, alertas de validade e relatórios automatizados para controle de perdas.
+</td>
+</tr>
+</table>
 
 <br>
 
-**[🎟️ Ticket Sales](https://github.com/Louiz404/Ticket-Sales)**
-
-> Stack: `ASP.NET Core` `.NET 10` `SQL`
-
-Plataforma de venda e gestão de ingressos para eventos. Seleção visual de assentos, geração de PDF com QR Code, dashboard para organizadores e controle de acesso via Identity.
-
----
-
-## Stack
+## GitHub
 
 <div align="center">
-  <br>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,cs,dotnet,mongodb,mysql,supabase,python,html,css,git,docker,linux,vscode&perline=8&theme=dark"/>
-  </a>
-  <br><br>
-</div>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Louiz404&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=FFFFFF&text_color=8b98ad&icon_color=4C8DFF&ring_color=4C8DFF&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louiz404&layout=compact&hide_border=true&bg_color=0A0E14&title_color=FFFFFF&text_color=8b98ad&langs_count=6" />
 
-## Atividade
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Louiz404&theme=github-dark&hide_border=true&border_radius=4&date_format=j%20M%5B%20Y%5D&background=0d1117&stroke=30363d&ring=e8e8e8&fire=e8e8e8&currStreakNum=e8e8e8&sideNums=888888&currStreakLabel=888888&sideLabels=888888&dates=555555" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Louiz404&show_icons=true&theme=github_dark&hide_border=true&border_radius=4&include_all_commits=true&icon_color=888888&title_color=e8e8e8&text_color=888888&bg_color=0d1117" width="48%"/>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Louiz404&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=888888&line=e8e8e8&point=e8e8e8&area_color=30363d" width="96%"/>
+
+<sub>Problemas não são obstáculos, mas oportunidades ímpares de superação e evolução.</sub>
+
 </div>
 
----
-
-<br>
-
-<div align="center">
-  <sub>Formado em Gestão de TI &nbsp;&middot;&nbsp; Experiência em Suporte & Infraestrutura &nbsp;&middot;&nbsp; Sempre construindo</sub>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=80&section=footer"/>
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:0B3D91,100:0A0E14&height=90&section=footer" />

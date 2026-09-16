@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Software Engineer full stack, focado em construir produtos de ponta a ponta — da modelagem do domínio à operação em produção. Atuo hoje no ecossistema **OutBroker** (PropTech) e conduzo o desenvolvimento técnico da **OutSign**, uma plataforma SaaS de assinatura eletrônica.
+Olá ! Meu nome é Luiz Canziani. Sou Engenheiro de Software **full stack**, focado em construir produtos de ponta a ponta, da modelagem do domínio à operação em produção. Atuo hoje no ecossistema **OutBroker** e conduzo o desenvolvimento técnico da **OutSign**, uma plataforma de assinatura eletrônica.
 
 Gosto de trabalhar sobre o problema inteiro: entender a necessidade real, desenhar a arquitetura, tomar as decisões técnicas certas e levar até produção.
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="128" viewBox="0 0 860 128">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1A33"/><stop offset="1" stop-color="#0A0E14"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2F6FE0"/><stop offset="1" stop-color="#6EA8FF"/>
+  </linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#8CB8FF"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.9" cy="0" r="0.8">
+    <stop offset="0" stop-color="#2F6FE0" stop-opacity="0.28"/><stop offset="1" stop-color="#2F6FE0" stop-opacity="0"/>
+  </radialGradient>
+</defs><style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .fade { animation: fade .9s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+</style><g class="fade" style="animation-delay:0.10s"><rect x="1" y="1" width="202" height="126" rx="14" fill="url(#bg)" stroke="#1F2A44"/><rect x="1" y="1" width="202" height="126" rx="14" fill="url(#glow)"/><text x="102" y="62" font-size="34" font-weight="800" fill="url(#num)" text-anchor="middle">+30 mil</text><text x="102" y="88" font-size="13.5" fill="#C9D4E5" text-anchor="middle">imóveis publicados</text><text x="102" y="108" font-size="10" font-weight="700" letter-spacing="1.4" fill="#4C8DFF" text-anchor="middle">OUTBROKER</text></g><g class="fade" style="animation-delay:0.22s"><rect x="220" y="1" width="202" height="126" rx="14" fill="url(#bg)" stroke="#1F2A44"/><rect x="220" y="1" width="202" height="126" rx="14" fill="url(#glow)"/><text x="321" y="62" font-size="34" font-weight="800" fill="url(#num)" text-anchor="middle">+25 mil</text><text x="321" y="88" font-size="13.5" fill="#C9D4E5" text-anchor="middle">documentos assinados</text><text x="321" y="108" font-size="10" font-weight="700" letter-spacing="1.4" fill="#4C8DFF" text-anchor="middle">OUTSIGN</text></g><g class="fade" style="animation-delay:0.34s"><rect x="438" y="1" width="202" height="126" rx="14" fill="url(#bg)" stroke="#1F2A44"/><rect x="438" y="1" width="202" height="126" rx="14" fill="url(#glow)"/><text x="539" y="62" font-size="34" font-weight="800" fill="url(#num)" text-anchor="middle">+1.000</text><text x="539" y="88" font-size="13.5" fill="#C9D4E5" text-anchor="middle">usuários ativos</text><text x="539" y="108" font-size="10" font-weight="700" letter-spacing="1.4" fill="#4C8DFF" text-anchor="middle">OUTSIGN</text></g><g class="fade" style="animation-delay:0.46s"><rect x="656" y="1" width="202" height="126" rx="14" fill="url(#bg)" stroke="#1F2A44"/><rect x="656" y="1" width="202" height="126" rx="14" fill="url(#glow)"/><text x="758" y="62" font-size="34" font-weight="800" fill="url(#num)" text-anchor="middle">4</text><text x="758" y="88" font-size="13.5" fill="#C9D4E5" text-anchor="middle">produtos em produção</text><text x="758" y="108" font-size="10" font-weight="700" letter-spacing="1.4" fill="#4C8DFF" text-anchor="middle">OU PILOTO</text></g></svg>

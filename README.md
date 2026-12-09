@@ -163,7 +163,7 @@ Os produtos da OutBroker são privados. Aqui ficam alguns projetos públicos que
 | Projeto | O que é | Stack |
 |:--|:--|:--|
 | 🎟️ [Ticket Sales](https://github.com/Louiz404/Ticket-Sales) | Venda de ingressos com seleção de assentos e ingresso em PDF com QR Code | ASP.NET Core · .NET 10 · SQL |
-| 🍌 [Quitanda Bits & Bananas](https://github.com/Louiz404/QuitandaBitseBananas) | Gestão de estoque com Kardex, controle de validade e dashboards | ASP.NET MVC · .NET 8 · Chart.js |
+| 🍌 [Quitanda Bits & Bananas](https://github.com/Louiz404/Quitanda-Sistema-Estoque) | Gestão de estoque com Kardex, controle de validade e dashboards | ASP.NET MVC · .NET 8 · Chart.js |
 | 🏦 [Ledger API](https://github.com/Louiz404/ledger-api-nestjs) | API de banco digital com transações atômicas (ACID) | NestJS · Prisma · PostgreSQL · Docker |
 
 ## 📊 Atividade no GitHub

@@ -35,10 +35,10 @@ Gosto de trabalhar sobre o problema inteiro: entender a necessidade real, desenh
 **OutBroker** · Engenheiro de Software &nbsp;<sub>jan. 2026 – atual · Remoto</sub>
 
 <div align="center">
-  <img width="49%" src="./assets/outbroker.svg" alt="OutBroker: plataforma imobiliária com +30 mil imóveis publicados" />
-  <img width="49%" src="./assets/outsign.svg" alt="OutSign: SaaS de assinatura eletrônica com +1.000 usuários e +25 mil documentos assinados" />
-  <img width="49%" src="./assets/meularbrasil.svg" alt="Meu Lar Brasil: financiamento imobiliário gamificado" />
-  <img width="49%" src="./assets/prospectame.svg" alt="Prospecta.me: agentes de IA para prospecção B2B" />
+  <img width="100%" src="./assets/prospectame.svg" alt="Prospecta.me: agentes de IA para prospecção B2B no WhatsApp, em destaque" />
+  <img width="49.4%" src="./assets/outbroker.svg" alt="OutBroker: plataforma imobiliária com +30 mil imóveis publicados" />
+  <img width="49.4%" src="./assets/outsign.svg" alt="OutSign: SaaS de assinatura eletrônica com +1.000 usuários e +25 mil documentos assinados" />
+  <img width="100%" src="./assets/meularbrasil.svg" alt="Meu Lar Brasil: financiamento imobiliário gamificado" />
 </div>
 
 <br>

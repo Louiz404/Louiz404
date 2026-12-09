@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="334" viewBox="0 0 420 334">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E1A33"/><stop offset="1" stop-color="#0A0E14"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2F6FE0"/><stop offset="1" stop-color="#6EA8FF"/>
+  </linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#8CB8FF"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.9" cy="0" r="0.8">
+    <stop offset="0" stop-color="#2F6FE0" stop-opacity="0.28"/><stop offset="1" stop-color="#2F6FE0" stop-opacity="0"/>
+  </radialGradient>
+</defs><style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .fade { animation: fade .9s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+</style><g class="fade" style="animation-delay:0.25s"><rect x="1" y="1" width="418" height="332" rx="16" fill="url(#bg)" stroke="#1F2A44"/><rect x="1" y="1" width="418" height="332" rx="16" fill="url(#glow)"/><rect x="24" y="1" width="372" height="3" rx="1.5" fill="url(#acc)"/><rect x="24" y="28" width="44" height="44" rx="12" fill="url(#acc)"/><text x="46" y="57" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">OS</text><text x="82" y="48" font-size="21" font-weight="700" fill="#FFFFFF">OutSign</text><text x="82" y="68" font-size="11" font-weight="700" fill="#6EA8FF" letter-spacing="1.2">SAAS · ASSINATURA ELETRÔNICA</text><text x="24" y="104" font-size="13.5" fill="#C9D4E5"><tspan fill="#FFFFFF" font-weight="600">+1.000 usuários</tspan> e <tspan fill="#FFFFFF" font-weight="600">+25 mil documentos</tspan> assinados.</text><text x="24" y="126" font-size="13.5" fill="#C9D4E5">Do zero à produção, de ponta a ponta, sozinho.</text><circle cx="30" cy="151.5" r="3" fill="#4C8DFF"/><text x="42" y="156" font-size="13" fill="#8B98AD">Filas e workers com <tspan fill="#FFFFFF" font-weight="600">BullMQ/Redis</tspan>, retries e idempotência</text><circle cx="30" cy="175.5" r="3" fill="#4C8DFF"/><text x="42" y="180" font-size="13" fill="#8B98AD">PDF em <tspan fill="#FFFFFF" font-weight="600">PAdES</tspan>, trilha de auditoria e validação</text><circle cx="30" cy="199.5" r="3" fill="#4C8DFF"/><text x="42" y="204" font-size="13" fill="#8B98AD">Auth com <tspan fill="#FFFFFF" font-weight="600">MFA, Passkeys/WebAuthn</tspan> e OAuth</text><circle cx="30" cy="223.5" r="3" fill="#4C8DFF"/><text x="42" y="228" font-size="13" fill="#8B98AD"><tspan fill="#FFFFFF" font-weight="600">Google Cloud</tspan> e S3, com CI/CD e testes</text><circle cx="30" cy="247.5" r="3" fill="#4C8DFF"/><text x="42" y="252" font-size="13" fill="#8B98AD">API de integração para outras plataformas</text><rect x="24" y="284" width="87" height="22" rx="11" fill="#13203A" stroke="#24406E"/><text x="68" y="299" font-size="11.5" fill="#9CC2FF" text-anchor="middle" font-weight="600">TypeScript</text><rect x="119.0" y="284" width="59" height="22" rx="11" fill="#13203A" stroke="#24406E"/><text x="149" y="299" font-size="11.5" fill="#9CC2FF" text-anchor="middle" font-weight="600">NestJS</text><rect x="186.4" y="284" width="52" height="22" rx="11" fill="#13203A" stroke="#24406E"/><text x="213" y="299" font-size="11.5" fill="#9CC2FF" text-anchor="middle" font-weight="600">Redis</text><rect x="246.9" y="284" width="87" height="22" rx="11" fill="#13203A" stroke="#24406E"/><text x="290" y="299" font-size="11.5" fill="#9CC2FF" text-anchor="middle" font-weight="600">PostgreSQL</text><rect x="341.9" y="284" width="39" height="22" rx="11" fill="#13203A" stroke="#24406E"/><text x="361" y="299" font-size="11.5" fill="#9CC2FF" text-anchor="middle" font-weight="600">GCP</text></g></svg>
